@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ewccli
-  version: "0.10.0"
+  version: "0.11.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ewccli-${{ version }}.tar.gz
-  sha256: c306256f4fa447ac570ed547985a5215b807928d6b663bcd62e23d88b9b7d584
+  sha256: 60a5738c5d9eb159448007eadd4a14f95e9fb779800f0722a97de90882bb2759
 
 build:
   number: 0
